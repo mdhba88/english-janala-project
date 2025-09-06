@@ -116,7 +116,7 @@ const displayLevelWord = (words) => {
       <div
         class="bg-[#F8F8F8] flex flex-col items-center p-10 rounded-xl gap-4 col-span-full"
       >
-        <img src="/assets/alert-error.png" alt="">
+        <img src="assets/alert-error.png" alt="">
         <h5 class="text-xs bangla-font text-[#79716B]">
           এই <span class="poppins">Lesson</span> এ এখনো কোন <span class="poppins">Vocabulary</span> যুক্ত করা হয়নি।
         </h5>
